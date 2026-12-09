@@ -1,0 +1,18 @@
+
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Sensitive files
+.env
+*.log
+
+# Temporary files
+.DS_Store
+Thumbs.db
